@@ -1,0 +1,13 @@
+Lenny: Welcome back to Lenny's Podcast. Today we are talking about hiring product managers with Jackie Bavaro, co-author of Cracking the PM Interview and Cracking the PM Career. Jackie, welcome.
+Jackie: Hi Lenny, great to be here.
+Lenny: Jackie, you've hired hundreds of PMs. What are the key pillars you look for when evaluating candidates?
+Jackie: I look for four primary competencies:
+1. Product Sense: Can this person design a product that users love? Can they think through user journeys and make good design trade-offs?
+2. Analytical Skills: Can they define the right metrics, analyze A/B test results, and use data to make decisions?
+3. Execution and Leadership: Can they drive a cross-functional team of engineering, design, and marketing to ship a high-quality product on time?
+4. Communication and Collaboration: Can they explain complex technical concepts to non-technical stakeholders, write clear documents, and manage conflicts?
+Lenny: How do you assess "Product Sense" in a 45-minute interview?
+Jackie: I like to ask design questions. For example, "Design an alarm clock for blind people" or "How would you improve Instagram Stories for senior citizens?". What I am looking for is not a brilliant final design, but the structured process. Does the candidate start by identifying the user persona and their unique pain points? Do they brainstorm creative solutions and then prioritize them based on feasibility and user impact? Or do they just jump straight into listing features?
+Lenny: That structure is so important. What is a red flag in PM interviews?
+Jackie: A big red flag is when a candidate is defensive during feedback. If I ask a clarifying question or push back on an assumption they made, and they immediately try to defend their original point instead of engaging in a collaborative discussion, that's a red flag. In real life, PMs have to collaborate with opinionated engineers and stakeholders every day. Defensiveness is toxic to teamwork.
+Lenny: So true. Thanks, Jackie!

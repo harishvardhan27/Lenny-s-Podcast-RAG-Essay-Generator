@@ -1,0 +1,14 @@
+Lenny: Welcome to Lenny's Podcast. Today my guest is Shreyas Doshi, former Product Lead at Stripe, Twitter, and Yahoo. Shreyas is well-known for his frameworks on product strategy and execution. Shreyas, it is great to have you.
+Shreyas: Thanks, Lenny. Great to be here.
+Lenny: Shreyas, let's talk about PRDs—Product Requirement Documents. A lot of agile teams think PRDs are obsolete. What is your view?
+Shreyas: The physical document is not what matters; the thinking process is what matters. A PRD is a tool to align the team on the "Why", "What", and "How" of a product. Writing forces clarity. If you cannot write a simple, structured 2-page document explaining the problem, the success metrics, and the core user stories, then you probably do not understand the feature you are trying to build.
+Lenny: Right. And how do you structure a great PRD?
+Shreyas: A high-quality PRD should always have:
+1. Problem Statement: Why are we building this? What user pain point are we solving?
+2. Target Audience: Who is this for?
+3. Success Metrics: How will we know if this succeeds? (e.g., increase activation by 5%, reduce customer support tickets).
+4. Out of Scope: What are we explicitly NOT building in this version? This is critical to prevent scope creep.
+5. User Stories and Requirements: The technical specifications and visual wireframe links.
+Lenny: Out of scope is so often forgotten. How do you handle prioritization when everything seems important?
+Shreyas: Most PMs use frameworks like RICE (Reach, Impact, Confidence, Effort). RICE is fine as a baseline, but it can be easily manipulated to justify whatever the PM wants to build. I prefer looking at tasks through the lens of "Lighthouses", "Enablers", and "Utilities". Lighthouses are features that establish your product's unique value proposition. Enablers are core features needed to make Lighthouses work. Utilities are hygiene features (like password reset) that you just need to have. Make sure you don't spend 90% of your time on Utilities and zero on Lighthouses.
+Lenny: That is a wonderful framework. Thank you, Shreyas.

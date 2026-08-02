@@ -1,0 +1,10 @@
+Lenny: Welcome to Lenny's Podcast. Today we are talking with Elena Verna, a growth expert who has scaled products like Miro, Amplitude, and SurveyMonkey. Elena, welcome to the show.
+Elena: Thanks for having me, Lenny. I am excited to talk all things growth loops.
+Lenny: Let's start with product-led growth. What is the biggest mistake you see startups make when trying to adopt PLG?
+Elena: The biggest mistake is thinking that PLG is just a self-serve checkout or a free trial. PLG is an organizational alignment. It means the product itself is the primary driver of acquisition, retention, and expansion. If your product does not have a natural viral loop or a high-value core action that users can do alone, simply removing the sales team won't make you PLG.
+Lenny: That makes total sense. Can you explain the difference between a linear funnel and a growth loop?
+Elena: Absolutely. In a traditional funnel, you put budget into marketing (like Google Ads or Facebook), users visit your page, some sign up, some buy, and then they are done. To get more users, you have to inject more cash. It is linear and costly. A growth loop is different. It is a system where the input leads to an action, which generates an output, and that output reinvests into the next input.
+Elena: For example, a viral loop: User A signs up (input), User A invites User B to collaborate on a Miro board (action), User B receives the invite and signs up (output), which becomes the new input. Now your users are acquiring more users for you, driving exponential, compounding growth.
+Lenny: How do you measure the strength of a product loop? Let's say, activation rate?
+Elena: Activation is key. Many teams focus on signups, but signups are a vanity metric. If a user signs up and never experiences the "Aha!" moment, they are gone. You need to define your "Aha!" moment. For Slack, it was sending 2,000 messages within a team. For Dropbox, it was putting one file in one folder on one device. Once you identify that, you optimize the onboarding flow to get users to that activation event as fast as possible.
+Lenny: That is super insightful. Thanks, Elena.

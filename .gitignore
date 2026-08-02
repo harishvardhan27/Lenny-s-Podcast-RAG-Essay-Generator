@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database
+*.db
+backend/data/chroma_db/
+
+# Node / React
+node_modules/
+dist/
+.eslintcache
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
