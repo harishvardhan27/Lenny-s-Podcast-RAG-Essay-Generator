@@ -8,7 +8,7 @@ A lightweight, local-friendly RAG (Retrieval-Augmented Generation) application t
 │   ├── app/
 │   │   ├── config.py         # Configuration settings & Dotenv loading
 │   │   ├── database.py       # SQLAlchemy engine & DB sessions
-│   │   ├── llm.py            # LLM provider wrappers (OpenAI & Ollama REST API)
+│   │   ├── llm.py            # LLM provider wrappers (OpenAI & Groq)
 │   │   ├── main.py           # FastAPI routes & App entry point
 │   │   ├── models.py         # SQLAlchemy tables (chat_sessions, messages)
 │   │   ├── rag.py            # Knowledge Base (ChromaDB + Chunking)
@@ -131,3 +131,9 @@ GROQ_CHAT_MODEL=llama-3.1-8b-instant
    npm run dev
    ```
 4. Open your browser and navigate to `http://localhost:5173`.
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
